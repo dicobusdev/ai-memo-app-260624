@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "url": "https://mcp.supabase.com/mcp?project_ref=jbuqweydbptdhtmkflan&features=account%2Cdatabase%2Cdocs%2Cdevelopment"
+    }
+  }
+}
